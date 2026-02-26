@@ -1,0 +1,27 @@
+# Secrets
+config.yaml
+
+# Output
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# venv
+venv/
+.venv/
